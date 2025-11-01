@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sentiment Classifier</title>
+</head>
+<body>
+  <h1>Simple Sentiment Classifier</h1>
+  <form method="POST" action="/predict">
+    <input type="text" name="text" placeholder="Type your sentence" required>
+    <button type="submit">Check</button>
+  </form>
+  {% if prediction %}
+  <h2>Result: {{ prediction }}</h2>
+  {% endif %}
+</body>
+</html>
